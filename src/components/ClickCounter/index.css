@@ -1,0 +1,35 @@
+/* Write your CSS here */
+.container {
+  display: flex;
+  font-family: 'Roboto';
+  background-color: #f1f5f8;
+  background-size: cover;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.button-style {
+}
+.count-head {
+  color: #2d3a35;
+  font-size: 50px;
+  max-width: 650px;
+  text-align: center;
+}
+span {
+  color: #c20a72;
+}
+p {
+  color: #2d3a35;
+  font-size: 20px;
+}
+.button-style {
+  background-color: #007bff;
+  padding: 20px;
+  color: #ffffff;
+  border-radius: 10px;
+  min-width: 120px;
+  cursor: pointer;
+  outline: none;
+}
